@@ -1,4 +1,4 @@
-flask
-python-docx
-requests
+Flask
+python-dotenv
 gunicorn
+
